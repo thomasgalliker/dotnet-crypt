@@ -43,11 +43,11 @@ Because the tool is called `dotnet-crypt`, it can also be invoked as `dotnet cry
 
 | Option | Description |
 |---|---|
-| `-i`, `--in` | The input file or folder (required). |
+| `-i`, `--in` | The input file or folder (required). It can also be passed as first argument without `-i`. |
 | `-o`, `--out` | The output path. If omitted, `.encrypted` is added to or removed from the input path. |
 | `-p`, `--password` | The password. |
 | `--cipher` | Encrypt only: `aes256-gcm` (default), `aes192-gcm`, `aes128-gcm` or `chacha20-poly1305`. Decryption reads the cipher from the file. |
-| `--overwrite` | Replaces the output file or folder if it already exists. |
+| `-f`, `--overwrite` | Replaces the output file or folder if it already exists. |
 
 ### Password
 

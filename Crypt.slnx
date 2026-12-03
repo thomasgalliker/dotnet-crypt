@@ -11,9 +11,7 @@
     <File Path="ReleaseNotes.txt" />
   </Folder>
   <Folder Name="/Tests/">
-    <Project Path="Tests/Crypt.CLI.Tests/Crypt.CLI.Tests.csproj" />
-    <Project Path="Tests/Crypt.Tests/Crypt.Tests.csproj" />
+    <Project Path="Tests/DotnetCrypt.Tests/DotnetCrypt.Tests.csproj" />
   </Folder>
-  <Project Path="Crypt.CLI/Crypt.CLI.csproj" />
-  <Project Path="Crypt/Crypt.csproj" />
+  <Project Path="DotnetCrypt/DotnetCrypt.csproj" />
 </Solution>
